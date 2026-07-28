@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* overflow: hidden; */
+}
+.nav-section{
+    background-image: url(images/Rectangle\ 1441.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.input-group input::placeholder{
+    color: white;
+}
+.hero-para{
+    font-size: 13px;
+}
+.list{
+    background-color: rgb(232, 232, 235);
+}
+.category-box{
+    background:#f3f3f3;
+    align-items: center;
+    padding:6px;
+    border-radius:4px;
+    gap:10px;
+}
+
+.active-btn{
+    background:white !important;
+    border-radius:25px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+.category-box{
+    width: 25vw;
+    align-self: center;
+    align-items: center;
+}
+.chart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.card-div{
+   
+}
+.text-accent{
+    color: #E58411;
+}
+.three-img{
+height: 60vh;
+width: 20vw; 
+margin-top: 40vh;   
+}
+.img-one{
+    height: 35vh;
+    width: 20vw;
+
+}
+
+
